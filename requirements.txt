@@ -1,0 +1,2 @@
+# No external dependencies required.
+# This project uses the Standard Python Library (Tkinter, sys, os, etc.)

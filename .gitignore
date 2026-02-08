@@ -1,0 +1,10 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+
+# Virtual environments
+venv/
+.env
